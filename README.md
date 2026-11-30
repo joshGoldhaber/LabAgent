@@ -33,8 +33,10 @@ Instructions:
     > but they are in principle not solvable with the transformer architecture.
 
 4. Modify this file to include an image demonstrating that your testcases are passing on github actions.
+5. <img width="630" height="106" alt="image" src="https://github.com/user-attachments/assets/11ff212e-7236-4abf-a026-fd4918c64afe" />
 
-5. Upload the url to your completed repo to sakai.
+
+6. Upload the url to your completed repo to sakai.
 
 <!--
 VERY IMPORTANT:
